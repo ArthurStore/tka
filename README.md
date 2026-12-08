@@ -1,4 +1,2 @@
 # tka
 
-Terminal Kubernetes Assistant
-
